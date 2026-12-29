@@ -1,0 +1,9 @@
+[
+  {
+    "username": "vans",
+    "password": "67bos",
+    "role": "owner",
+    "expiredDate": "2099-12-31",
+    "coins": 999999
+  }
+]
